@@ -15,11 +15,10 @@ import { getPillarSiloPosts } from '../../lib/siloPosts';
  * nội dung từ dong-phuc-jumping-trampoline-v3.md (01/12/2026) (xem ghi chú đối chiếu trong JumpingUniviPage.jsx).
  * KHÔNG có lưới sản phẩm và sidebar lọc (Jumping dùng chung đồng phục với các môn khác).
  *
- * ⚠ JUMPING_PAGE_DRAFT = true → noindex, follow và chưa có trong sitemap.
- *   Khi nội dung + ảnh đã duyệt: đặt false, thêm "dong-phuc-jumping-trampoline" vào pages/sitemap-categories.xml.ts
- *   (và menu/sidebar nếu muốn).
+ * JUMPING_PAGE_DRAFT = false (xuất bản 02/12/2026): index, follow; đã có trong pages/sitemap-categories.xml.ts.
+ *   Đặt lại true nếu cần ẩn trang khỏi Google (nhớ bỏ khỏi sitemap).
  */
-const JUMPING_PAGE_DRAFT = true;
+const JUMPING_PAGE_DRAFT = false;
 
 const SLUG = 'dong-phuc-jumping-trampoline';
 const SITE = 'https://dongphucunivi.com';

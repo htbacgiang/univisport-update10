@@ -11,6 +11,7 @@ const categories = [
   "dong-phuc-yoga",
   "dong-phuc-pilates",
   "dong-phuc-pickleball",
+  "dong-phuc-jumping-trampoline",
   "dong-phuc-ao-gio",
   "dong-phuc-chay-bo",
   "dong-phuc-golf-tennis",
